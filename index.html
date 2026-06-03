@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Brew Haven Café</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<nav>
+
+<h2>Brew Haven ☕</h2>
+
+<ul>
+<li><a href="#menu">Menu</a></li>
+<li><a href="#reviews">Reviews</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>Fresh Coffee, Fresh Mornings</h1>
+
+<p id="typing"></p>
+
+<button onclick="scrollToMenu()">
+Explore Menu
+</button>
+
+</div>
+
+</section>
+
+<section id="menu" class="menu">
+
+<h2>Our Specials</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Espresso</h3>
+<p>Strong and bold coffee shot.</p>
+</div>
+
+<div class="card">
+<h3>Cappuccino</h3>
+<p>Rich milk foam and espresso.</p>
+</div>
+
+<div class="card">
+<h3>Cold Brew</h3>
+<p>Chilled smooth coffee experience.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="reviews" class="reviews">
+
+<h2>Happy Customers</h2>
+
+<div id="customers" class="customer-grid"></div>
+
+</section>
+
+<section id="contact" class="contact">
+
+<h2>Contact Us</h2>
+
+<form id="contactForm">
+
+<input type="text" id="name" placeholder="Your Name">
+
+<input type="email" id="email" placeholder="Your Email">
+
+<textarea placeholder="Message"></textarea>
+
+<button type="submit">
+Send
+</button>
+
+<p id="message"></p>
+
+</form>
+
+</section>
+
+<footer>
+
+<p>© 2026 Brew Haven Café</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
